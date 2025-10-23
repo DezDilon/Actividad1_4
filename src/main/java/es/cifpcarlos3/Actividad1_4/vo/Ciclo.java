@@ -12,4 +12,7 @@ import java.io.Serializable;
 public class Ciclo implements Serializable {
     private String codigo;
     private String nombre;
+    private String horas;
+    private String codigoFamilia;
+    private String codigoGrado;
 }
