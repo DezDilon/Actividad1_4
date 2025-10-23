@@ -63,7 +63,7 @@ public class GestorFormacion2 {
             String linea;
             while ((linea = br.readLine()) != null){
                 linea = linea.replace("'", "").trim().split(",")[1];
-                for()
+
 
             }
         }catch (Exception e){
